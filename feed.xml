@@ -130,8 +130,8 @@
     <vehicle_id>a25d603c-1916-4efc-9cba-45f5e8617eec</vehicle_id>
     <vehicle_registration_plate>LLH11J</vehicle_registration_plate>
     <title>Volkswagen ID.5 77 kWh 4Motion, 299hk</title>
-    <description>77 kWh 4Motion, 299hk. Utrustningsnivå: Comfort Plus. Miltal: 6 268 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: El. Registreringsnummer: LLH11J. Billån från 4 076 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 2 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 2</g:custom_label_0>
+    <description>77 kWh 4Motion, 299hk. Utrustningsnivå: Comfort Plus. Miltal: 6 268 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: El. Registreringsnummer: LLH11J. Billån från 4 076 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 3 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 3</g:custom_label_0>
     <g:custom_label_2>4076</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 6 268 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/a25d603c-1916-4efc-9cba-45f5e8617eec</link>
@@ -566,8 +566,8 @@
     <vehicle_id>8f8f3e7b-495a-46f7-b449-072d3a02f299</vehicle_id>
     <vehicle_registration_plate>WXU513</vehicle_registration_plate>
     <title>Volvo V70 D3 Classic Summum Drag/ Värmare/ Rattvärme/BLIS/</title>
-    <description>D3 Classic Summum Drag/ Värmare/ Rattvärme/BLIS/. Utrustningsnivå: Summum. Miltal: 20 909 mil. Årsmodell: 2016. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: WXU513. Billån från 1 490 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 5 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 5</g:custom_label_0>
+    <description>D3 Classic Summum Drag/ Värmare/ Rattvärme/BLIS/. Utrustningsnivå: Summum. Miltal: 20 909 mil. Årsmodell: 2016. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: WXU513. Billån från 1 490 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 6 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 6</g:custom_label_0>
     <g:custom_label_2>1490</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 20 909 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/8f8f3e7b-495a-46f7-b449-072d3a02f299</link>
@@ -603,43 +603,11 @@
     <item>
     <google_product_category>916</google_product_category>
     <fb_product_category>173</fb_product_category>
-    <vehicle_id>5da3eb8d-756a-420f-a7e4-4a8ab55ebcb3</vehicle_id>
-    <vehicle_registration_plate>JBZ89E</vehicle_registration_plate>
-    <title>Renault Kangoo Skåp Nordic dCi 115 L2 A II</title>
-    <description>Skåp Nordic dCi 115 L2 A II. Miltal: 0 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: JBZ89E. Billån från 3 507 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 5 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 5</g:custom_label_0>
-    <g:custom_label_2>3507</g:custom_label_2>
-    <g:custom_label_3>Mätarställning: 0 mil</g:custom_label_3>
-    <link>https://goingebil.se/sok/id/5da3eb8d-756a-420f-a7e4-4a8ab55ebcb3</link>
-    <url>https://goingebil.se/sok/id/5da3eb8d-756a-420f-a7e4-4a8ab55ebcb3</url>
-    <brand>Renault</brand>
-    <make>Renault</make>
-    <model>Kangoo</model>
-    <year>2026</year>
-    <body_style>Sedan</body_style>
-    <fuel_type>Diesel</fuel_type>
-    <transmission>Automatic</transmission>
-    <price>317500 SEK</price>
-    <address format="simple">
-      <component name="addr1">Göinge Bil Hässleholm</component>
-      <component name="city">Hässleholm</component>
-      <component name="region">Hässleholm</component>
-      <component name="country">SE</component>
-    </address>
-    <sale_price>317500 SEK</sale_price>
-    <availability>in stock</availability>
-    <condition>new</condition>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <dealer_id>d2b9350b-4949-4df8-b8d0-292cb1986347</dealer_id>
-    </item>
-    <item>
-    <google_product_category>916</google_product_category>
-    <fb_product_category>173</fb_product_category>
     <vehicle_id>5068b485-ffeb-4ace-996c-d54dc8bb226a</vehicle_id>
     <vehicle_registration_plate>RWG83S</vehicle_registration_plate>
     <title>Renault Kangoo Skåp 45kWh Base Line L1</title>
-    <description>Skåp 45kWh Base Line L1. Miltal: 0 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: El. Registreringsnummer: RWG83S. Billån från 3 991 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 5 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 5</g:custom_label_0>
+    <description>Skåp 45kWh Base Line L1. Miltal: 0 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: El. Registreringsnummer: RWG83S. Billån från 3 991 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 6 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 6</g:custom_label_0>
     <g:custom_label_2>3991</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 0 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/5068b485-ffeb-4ace-996c-d54dc8bb226a</link>
@@ -674,8 +642,8 @@
     <vehicle_id>e6744a93-d1d9-4551-af5b-eeb7159d4e48</vehicle_id>
     <vehicle_registration_plate>KRB46L</vehicle_registration_plate>
     <title>Renault Trafic Skåp PhII Nord L2H1 150 A II</title>
-    <description>Skåp PhII Nord L2H1 150 A II. Miltal: 0 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: KRB46L. Billån från 4 612 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 5 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 5</g:custom_label_0>
+    <description>Skåp PhII Nord L2H1 150 A II. Miltal: 0 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: KRB46L. Billån från 4 612 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 6 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 6</g:custom_label_0>
     <g:custom_label_2>4612</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 0 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/e6744a93-d1d9-4551-af5b-eeb7159d4e48</link>
@@ -706,8 +674,8 @@
     <vehicle_id>ffaee18c-9084-4b52-a7a8-6f6270baaf17</vehicle_id>
     <vehicle_registration_plate>LOR04E</vehicle_registration_plate>
     <title>Renault Trafic Skåp PhII Nord L2H1 150 A II</title>
-    <description>Skåp PhII Nord L2H1 150 A II. Miltal: 0 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: LOR04E. Billån från 4 612 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 5 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 5</g:custom_label_0>
+    <description>Skåp PhII Nord L2H1 150 A II. Miltal: 0 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: LOR04E. Billån från 4 612 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 6 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 6</g:custom_label_0>
     <g:custom_label_2>4612</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 0 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/ffaee18c-9084-4b52-a7a8-6f6270baaf17</link>
@@ -738,8 +706,8 @@
     <vehicle_id>d54f7cf2-22ed-4ab1-a6a6-539c70667d88</vehicle_id>
     <vehicle_registration_plate>PYF36A</vehicle_registration_plate>
     <title>Renault Trafic Skåp PhII Nord L2H1 150 A II</title>
-    <description>Skåp PhII Nord L2H1 150 A II. Miltal: 0 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: PYF36A. Billån från 4 681 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 5 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 5</g:custom_label_0>
+    <description>Skåp PhII Nord L2H1 150 A II. Miltal: 0 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: PYF36A. Billån från 4 681 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 6 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 6</g:custom_label_0>
     <g:custom_label_2>4681</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 0 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/d54f7cf2-22ed-4ab1-a6a6-539c70667d88</link>
@@ -1081,8 +1049,8 @@
     <vehicle_id>ab726f7c-ec5d-4ae1-bffa-c4ef11c14614</vehicle_id>
     <vehicle_registration_plate>UGL69P</vehicle_registration_plate>
     <title>Volvo V60 D3 AWD Momentum Advanced SE II/ Värmare/ Elbaklucka</title>
-    <description>D3 AWD Momentum Advanced SE II/ Värmare/ Elbaklucka. Utrustningsnivå: Momentum. Miltal: 11 065 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: UGL69P. Billån från 2 751 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 10 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 10</g:custom_label_0>
+    <description>D3 AWD Momentum Advanced SE II/ Värmare/ Elbaklucka. Utrustningsnivå: Momentum. Miltal: 11 065 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: UGL69P. Billån från 2 751 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 11 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 11</g:custom_label_0>
     <g:custom_label_2>2751</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 11 065 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/ab726f7c-ec5d-4ae1-bffa-c4ef11c14614</link>
@@ -1121,8 +1089,8 @@
     <vehicle_id>568babe7-c1bc-4f0c-ab04-9366250692dd</vehicle_id>
     <vehicle_registration_plate>REL40K</vehicle_registration_plate>
     <title>Renault Rafale PHEV 300 esprit Alpine Edition/ 360 kamera/ Parkassist</title>
-    <description>PHEV 300 esprit Alpine Edition/ 360 kamera/ Parkassist. Miltal: 1 351 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: REL40K. Billån från 5 071 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 10 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 10</g:custom_label_0>
+    <description>PHEV 300 esprit Alpine Edition/ 360 kamera/ Parkassist. Miltal: 1 351 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: REL40K. Billån från 5 071 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 11 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 11</g:custom_label_0>
     <g:custom_label_2>5071</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 1 351 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/568babe7-c1bc-4f0c-ab04-9366250692dd</link>
@@ -1320,8 +1288,8 @@
     <vehicle_id>578760dd-a38c-4bf5-9d0f-eab0fc8aac95</vehicle_id>
     <vehicle_registration_plate>KEL90K</vehicle_registration_plate>
     <title>Renault Clio TCe 90 Equilibre II 5-d</title>
-    <description>TCe 90 Equilibre II 5-d. Utrustningsnivå: Equilibre. Miltal: 2 770 mil. Årsmodell: 2023. Växellåda: Manuell. Bränsle: Bensin. Registreringsnummer: KEL90K. Billån från 1 867 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 17 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 17</g:custom_label_0>
+    <description>TCe 90 Equilibre II 5-d. Utrustningsnivå: Equilibre. Miltal: 2 770 mil. Årsmodell: 2023. Växellåda: Manuell. Bränsle: Bensin. Registreringsnummer: KEL90K. Billån från 1 867 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 18 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 18</g:custom_label_0>
     <g:custom_label_2>1867</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 2 770 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/578760dd-a38c-4bf5-9d0f-eab0fc8aac95</link>
@@ -1360,8 +1328,8 @@
     <vehicle_id>f0bcce82-9422-4dca-a431-f656ac350547</vehicle_id>
     <vehicle_registration_plate>UCT17R</vehicle_registration_plate>
     <title>Honda CR-V Lifestyl</title>
-    <description>Lifestyl. Utrustningsnivå: Lifestyle. Miltal: 14 476 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: UCT17R. Billån från 2 751 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 17 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 17</g:custom_label_0>
+    <description>Lifestyl. Utrustningsnivå: Lifestyle. Miltal: 14 476 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: UCT17R. Billån från 2 751 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 18 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 18</g:custom_label_0>
     <g:custom_label_2>2751</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 14 476 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/f0bcce82-9422-4dca-a431-f656ac350547</link>
@@ -1480,8 +1448,8 @@
     <vehicle_id>2e0b6e02-eee7-48ef-89a2-d838450c4d7c</vehicle_id>
     <vehicle_registration_plate>YAL059</vehicle_registration_plate>
     <title>BMW 3-serie Sport Line</title>
-    <description>Sport Line. Utrustningsnivå: Sport line. Miltal: 8 027 mil. Årsmodell: 2016. Växellåda: Automat. Bränsle: Bensin. Registreringsnummer: YAL059. Billån från 2 530 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 18 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 18</g:custom_label_0>
+    <description>Sport Line. Utrustningsnivå: Sport line. Miltal: 8 027 mil. Årsmodell: 2016. Växellåda: Automat. Bränsle: Bensin. Registreringsnummer: YAL059. Billån från 2 530 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 19 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 19</g:custom_label_0>
     <g:custom_label_2>2530</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 8 027 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/2e0b6e02-eee7-48ef-89a2-d838450c4d7c</link>
@@ -1840,8 +1808,8 @@
     <vehicle_id>2774a6fe-4bb5-42dd-967b-2f165417346a</vehicle_id>
     <vehicle_registration_plate>FBD25R</vehicle_registration_plate>
     <title>Polestar 2 Plus Pilot</title>
-    <description>Plus Pilot. Miltal: 10 915 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: El. Registreringsnummer: FBD25R. Billån från 3 579 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 23 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 23</g:custom_label_0>
+    <description>Plus Pilot. Miltal: 10 915 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: El. Registreringsnummer: FBD25R. Billån från 3 579 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 24 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 24</g:custom_label_0>
     <g:custom_label_2>3579</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 10 915 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/2774a6fe-4bb5-42dd-967b-2f165417346a</link>
@@ -2080,10 +2048,10 @@
     <vehicle_id>0bc19bf5-4992-4a3b-8bc9-5799afb73c27</vehicle_id>
     <vehicle_registration_plate>TGJ99Y</vehicle_registration_plate>
     <title>Dacia Duster 4x4 mildhybrid 130 extreme/ Dragkrok/ City-Paket</title>
-    <description>4x4 mildhybrid 130 extreme/ Dragkrok/ City-Paket. Miltal: 2 600 mil. Årsmodell: 2025. Växellåda: Manuell. Bränsle: Bensin. Registreringsnummer: TGJ99Y. Billån från 2 983 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 26 dagar sedan.</description>
+    <description>4x4 mildhybrid 130 extreme/ Dragkrok/ City-Paket. Miltal: 2 808 mil. Årsmodell: 2025. Växellåda: Manuell. Bränsle: Bensin. Registreringsnummer: TGJ99Y. Billån från 2 983 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 26 dagar sedan.</description>
     <g:custom_label_0>Dagar i lager: 26</g:custom_label_0>
     <g:custom_label_2>2983</g:custom_label_2>
-    <g:custom_label_3>Mätarställning: 2 600 mil</g:custom_label_3>
+    <g:custom_label_3>Mätarställning: 2 808 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/0bc19bf5-4992-4a3b-8bc9-5799afb73c27</link>
     <url>https://goingebil.se/sok/id/0bc19bf5-4992-4a3b-8bc9-5799afb73c27</url>
     <brand>Dacia</brand>
@@ -2095,7 +2063,7 @@
     <model>Duster</model>
     <year>2025</year>
     <mileage>
-      <value>26000</value>
+      <value>28080</value>
       <unit>KM</unit>
     </mileage>
     <body_style>Sedan</body_style>
@@ -2160,8 +2128,8 @@
     <vehicle_id>2884e34b-d183-400b-971d-a6489f552afd</vehicle_id>
     <vehicle_registration_plate>JAE573</vehicle_registration_plate>
     <title>Mercedes-Benz GLC 9G-Tronic</title>
-    <description>9G-Tronic. Utrustningsnivå: Avantgarde. Miltal: 5 537 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: JAE573. Billån från 6 065 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 26 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 26</g:custom_label_0>
+    <description>9G-Tronic. Utrustningsnivå: Avantgarde. Miltal: 5 537 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: JAE573. Billån från 6 065 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 27 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 27</g:custom_label_0>
     <g:custom_label_2>6065</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 5 537 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/2884e34b-d183-400b-971d-a6489f552afd</link>
@@ -2400,8 +2368,8 @@
     <vehicle_id>de7e918e-9108-4774-96b6-41b55e3f1f6e</vehicle_id>
     <vehicle_registration_plate>WBD93P</vehicle_registration_plate>
     <title>Ford Mustang Mach-E Premium LRDM 87kWh</title>
-    <description>Premium LRDM 87kWh. Miltal: 3 119 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: El. Registreringsnummer: WBD93P. Billån från 4 960 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 30 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 30</g:custom_label_0>
+    <description>Premium LRDM 87kWh. Miltal: 3 119 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: El. Registreringsnummer: WBD93P. Billån från 4 960 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 31 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 31</g:custom_label_0>
     <g:custom_label_2>4960</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 3 119 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/de7e918e-9108-4774-96b6-41b55e3f1f6e</link>
@@ -2720,8 +2688,8 @@
     <vehicle_id>a5b5b981-0e20-4919-a51b-ccdab44c8f9c</vehicle_id>
     <vehicle_registration_plate>OKS23S</vehicle_registration_plate>
     <title>Volvo V60 Recharge T6 Core Edition Drag/ Navi/ Kamera/ BLIS</title>
-    <description>Recharge T6 Core Edition Drag/ Navi/ Kamera/ BLIS. Utrustningsnivå: Core. Miltal: 9 872 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: OKS23S. Billån från 4 187 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 38 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 38</g:custom_label_0>
+    <description>Recharge T6 Core Edition Drag/ Navi/ Kamera/ BLIS. Utrustningsnivå: Core. Miltal: 9 872 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: OKS23S. Billån från 4 187 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 39 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 39</g:custom_label_0>
     <g:custom_label_2>4187</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 9 872 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/a5b5b981-0e20-4919-a51b-ccdab44c8f9c</link>
@@ -3760,8 +3728,8 @@
     <vehicle_id>b19826af-ec5a-480f-8aa9-e9cd3290afc8</vehicle_id>
     <vehicle_registration_plate>TUN984</vehicle_registration_plate>
     <title>Volvo XC60 Recharge T8 II R-Design 456hk/ 21&quot;/ Drag/ H/K/ 360/ Lounge/ Klimat/ Tonade/ Dynamiska LED</title>
-    <description>Recharge T8 II R-Design 456hk/ 21&quot;/ Drag/ H/K/ 360/ Lounge/ Klimat/ Tonade/ Dynamiska LED. Utrustningsnivå: R-Design. Miltal: 13 621 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: TUN984. Billån från 4 960 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 49 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 49</g:custom_label_0>
+    <description>Recharge T8 II R-Design 456hk/ 21&quot;/ Drag/ H/K/ 360/ Lounge/ Klimat/ Tonade/ Dynamiska LED. Utrustningsnivå: R-Design. Miltal: 13 621 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: TUN984. Billån från 4 960 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 50 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 50</g:custom_label_0>
     <g:custom_label_2>4960</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 13 621 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/b19826af-ec5a-480f-8aa9-e9cd3290afc8</link>
@@ -5297,8 +5265,8 @@
     <vehicle_id>84e452a1-420a-4ce5-b103-4291e56105ce</vehicle_id>
     <vehicle_registration_plate>BRG255</vehicle_registration_plate>
     <title>Škoda Kodiaq Businessline 7-sits/ Dragkrok/ Businesspaket/ Värmare/ 360/ Alcantara-stolar</title>
-    <description>Businessline 7-sits/ Dragkrok/ Businesspaket/ Värmare/ 360/ Alcantara-stolar. Utrustningsnivå: Businessline. Miltal: 18 643 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: BRG255. Billån från 2 530 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 81 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 81</g:custom_label_0>
+    <description>Businessline 7-sits/ Dragkrok/ Businesspaket/ Värmare/ 360/ Alcantara-stolar. Utrustningsnivå: Businessline. Miltal: 18 643 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: BRG255. Billån från 2 530 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 82 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 82</g:custom_label_0>
     <g:custom_label_2>2530</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 18 643 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/84e452a1-420a-4ce5-b103-4291e56105ce</link>
@@ -5537,10 +5505,10 @@
     <vehicle_id>c78e2e76-ce7a-46ee-9bad-0348f6e675d1</vehicle_id>
     <vehicle_registration_plate>YPB341</vehicle_registration_plate>
     <title>BMW 5-serie M-Sport/ El-Dragkrok</title>
-    <description>M-Sport/ El-Dragkrok. Utrustningsnivå: M Sport. Miltal: 12 966 mil. Årsmodell: 2018. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: YPB341. Billån från 3 082 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 87 dagar sedan.</description>
+    <description>M-Sport/ El-Dragkrok. Utrustningsnivå: M Sport. Miltal: 12 969 mil. Årsmodell: 2018. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: YPB341. Billån från 3 082 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 87 dagar sedan.</description>
     <g:custom_label_0>Dagar i lager: 87</g:custom_label_0>
     <g:custom_label_2>3082</g:custom_label_2>
-    <g:custom_label_3>Mätarställning: 12 966 mil</g:custom_label_3>
+    <g:custom_label_3>Mätarställning: 12 969 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/c78e2e76-ce7a-46ee-9bad-0348f6e675d1</link>
     <url>https://goingebil.se/sok/id/c78e2e76-ce7a-46ee-9bad-0348f6e675d1</url>
     <brand>BMW</brand>
@@ -5552,7 +5520,7 @@
     <model>5-serie</model>
     <year>2018</year>
     <mileage>
-      <value>129660</value>
+      <value>129690</value>
       <unit>KM</unit>
     </mileage>
     <body_style>Sedan</body_style>
@@ -5817,8 +5785,8 @@
     <vehicle_id>22963bfa-44ec-4208-b860-74be5bc7c73e</vehicle_id>
     <vehicle_registration_plate>JBG08G</vehicle_registration_plate>
     <title>BMW 3-serie 258hk Drag/ Backkamera/ Navi</title>
-    <description>258hk Drag/ Backkamera/ Navi. Utrustningsnivå: M Sport. Miltal: 14 036 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Bensin. Registreringsnummer: JBG08G. Billån från 3 313 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 95 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 95</g:custom_label_0>
+    <description>258hk Drag/ Backkamera/ Navi. Utrustningsnivå: M Sport. Miltal: 14 036 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Bensin. Registreringsnummer: JBG08G. Billån från 3 313 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 96 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 96</g:custom_label_0>
     <g:custom_label_2>3313</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 14 036 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/22963bfa-44ec-4208-b860-74be5bc7c73e</link>
@@ -6332,8 +6300,8 @@
     <vehicle_id>2a559cb3-2979-43ca-a32a-abcbf36d3024</vehicle_id>
     <vehicle_registration_plate>OBZ23C</vehicle_registration_plate>
     <title>Volkswagen Passat 1.5 TSI DSG Drag/ Värmare/ Carplay/</title>
-    <description>1.5 TSI DSG Drag/ Värmare/ Carplay/. Utrustningsnivå: Base. Miltal: 7 346 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Registreringsnummer: OBZ23C. Billån från 3 082 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 153 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 153</g:custom_label_0>
+    <description>1.5 TSI DSG Drag/ Värmare/ Carplay/. Utrustningsnivå: Base. Miltal: 7 346 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Registreringsnummer: OBZ23C. Billån från 3 082 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 154 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 154</g:custom_label_0>
     <g:custom_label_2>3082</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 7 346 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/2a559cb3-2979-43ca-a32a-abcbf36d3024</link>
@@ -6492,8 +6460,8 @@
     <vehicle_id>36cf45df-4d39-47af-94f7-bebf24d228d1</vehicle_id>
     <vehicle_registration_plate>XTE21X</vehicle_registration_plate>
     <title>Volvo XC60 Recharge T6 Core Edition/ Drag/ Pano/ Kamera/ PDC/ VoC/ Keyless/ Carplay</title>
-    <description>Recharge T6 Core Edition/ Drag/ Pano/ Kamera/ PDC/ VoC/ Keyless/ Carplay. Utrustningsnivå: Core. Miltal: 9 711 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: XTE21X. Billån från 4 187 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 158 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 158</g:custom_label_0>
+    <description>Recharge T6 Core Edition/ Drag/ Pano/ Kamera/ PDC/ VoC/ Keyless/ Carplay. Utrustningsnivå: Core. Miltal: 9 711 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: XTE21X. Billån från 4 187 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 159 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 159</g:custom_label_0>
     <g:custom_label_2>4187</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 9 711 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/36cf45df-4d39-47af-94f7-bebf24d228d1</link>
@@ -6532,8 +6500,8 @@
     <vehicle_id>eefbc2a4-7940-445f-8bcd-828606ed7735</vehicle_id>
     <vehicle_registration_plate>JAW45E</vehicle_registration_plate>
     <title>Volkswagen Golf 1.5 eTSI DSG/ Drag/ Kamera/ Park-värme/ PDC</title>
-    <description>1.5 eTSI DSG/ Drag/ Kamera/ Park-värme/ PDC. Utrustningsnivå: Base. Miltal: 7 165 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Registreringsnummer: JAW45E. Billån från 2 751 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 158 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 158</g:custom_label_0>
+    <description>1.5 eTSI DSG/ Drag/ Kamera/ Park-värme/ PDC. Utrustningsnivå: Base. Miltal: 7 165 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Registreringsnummer: JAW45E. Billån från 2 751 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 159 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 159</g:custom_label_0>
     <g:custom_label_2>2751</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 7 165 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/eefbc2a4-7940-445f-8bcd-828606ed7735</link>
@@ -7085,8 +7053,8 @@
     <vehicle_id>b85a067e-58eb-460e-948d-b4a44d3047b4</vehicle_id>
     <vehicle_registration_plate>YHO703</vehicle_registration_plate>
     <title>Mercedes-Benz E-Klass 9G-Tronic 194hk AMG/ Widescreen/ Drag/ Värmare/</title>
-    <description>9G-Tronic 194hk AMG/ Widescreen/ Drag/ Värmare/. Utrustningsnivå: AMG Line. Miltal: 17 058 mil. Årsmodell: 2017. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: YHO703. Billån från 2 761 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 297 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 297</g:custom_label_0>
+    <description>9G-Tronic 194hk AMG/ Widescreen/ Drag/ Värmare/. Utrustningsnivå: AMG Line. Miltal: 17 058 mil. Årsmodell: 2017. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: YHO703. Billån från 2 761 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 298 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 298</g:custom_label_0>
     <g:custom_label_2>2761</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 17 058 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/b85a067e-58eb-460e-948d-b4a44d3047b4</link>
