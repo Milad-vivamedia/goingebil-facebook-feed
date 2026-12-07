@@ -7,6 +7,86 @@
     <item>
     <google_product_category>916</google_product_category>
     <fb_product_category>173</fb_product_category>
+    <vehicle_id>c1676e87-976d-4de6-b90e-80a4ab26bba3</vehicle_id>
+    <vehicle_registration_plate>WAY577</vehicle_registration_plate>
+    <title>Tesla Model Y 299hk Dragkrok</title>
+    <description>299hk Dragkrok. Utrustningsnivå: RWD. Miltal: 5 926 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: El. Registreringsnummer: WAY577. Billån från 4 297 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 0 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 0</g:custom_label_0>
+    <g:custom_label_2>4297</g:custom_label_2>
+    <g:custom_label_3>Mätarställning: 5 926 mil</g:custom_label_3>
+    <link>https://goingebil.se/sok/id/c1676e87-976d-4de6-b90e-80a4ab26bba3</link>
+    <url>https://goingebil.se/sok/id/c1676e87-976d-4de6-b90e-80a4ab26bba3</url>
+    <brand>Tesla</brand>
+    <make>Tesla</make>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/ba68ac06900849af8ce73179ebe2daef/9f96b2da502a45aa97814bc3194240f9?format=jpeg&amp;w=770&amp;overlay=c44aef8d-90d4-45b5-a309-cd5e45c753f1</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>Model Y</model>
+    <year>2024</year>
+    <mileage>
+      <value>59260</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Electric</fuel_type>
+    <transmission>Automatic</transmission>
+    <price>389000 SEK</price>
+    <address format="simple">
+      <component name="addr1">Göinge Bil Osby</component>
+      <component name="city">Osby</component>
+      <component name="region">Osby</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>389000 SEK</sale_price>
+    <availability>in stock</availability>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <dealer_id>a50b93cc-54dc-4472-b245-82225330de2f</dealer_id>
+    </item>
+    <item>
+    <google_product_category>916</google_product_category>
+    <fb_product_category>173</fb_product_category>
+    <vehicle_id>453902f9-49fe-4be5-927e-7e19ed154407</vehicle_id>
+    <vehicle_registration_plate>GGD393</vehicle_registration_plate>
+    <title>Kia Optima Backkamera/Skinn/Ventilerade stolar/Navi</title>
+    <description>Backkamera/Skinn/Ventilerade stolar/Navi. Miltal: 11 963 mil. Årsmodell: 2018. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: GGD393. Billån från 1 867 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 0 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 0</g:custom_label_0>
+    <g:custom_label_2>1867</g:custom_label_2>
+    <g:custom_label_3>Mätarställning: 11 963 mil</g:custom_label_3>
+    <link>https://goingebil.se/sok/id/453902f9-49fe-4be5-927e-7e19ed154407</link>
+    <url>https://goingebil.se/sok/id/453902f9-49fe-4be5-927e-7e19ed154407</url>
+    <brand>Kia</brand>
+    <make>Kia</make>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/97c063b73cc840489c27c9618e6e9d6c/9bf183ee6c374b1ea4df4bd5b02d1466?format=jpeg&amp;w=770&amp;overlay=c44aef8d-90d4-45b5-a309-cd5e45c753f1</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>Optima</model>
+    <year>2018</year>
+    <mileage>
+      <value>119630</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Bensin+El</fuel_type>
+    <transmission>Automatic</transmission>
+    <price>169000 SEK</price>
+    <address format="simple">
+      <component name="addr1">Göinge Bil Osby</component>
+      <component name="city">Osby</component>
+      <component name="region">Osby</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>169000 SEK</sale_price>
+    <availability>in stock</availability>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <dealer_id>a50b93cc-54dc-4472-b245-82225330de2f</dealer_id>
+    </item>
+    <item>
+    <google_product_category>916</google_product_category>
+    <fb_product_category>173</fb_product_category>
     <vehicle_id>af114034-39ae-48b5-8dbc-8319de1f4fef</vehicle_id>
     <vehicle_registration_plate>YTJ03J</vehicle_registration_plate>
     <title>Kia Niro Plug-In Advance</title>
@@ -90,8 +170,8 @@
     <vehicle_id>16acdbed-0ce4-47bd-afd1-7f3eb0fcc9f2</vehicle_id>
     <vehicle_registration_plate>MDL85B</vehicle_registration_plate>
     <title>Volkswagen Caddy DSG 2.0 TDI/ Dragkrok/ ergoComfort/ Värmare/ PDC/ Lights &amp; Vision paket</title>
-    <description>DSG 2.0 TDI/ Dragkrok/ ergoComfort/ Värmare/ PDC/ Lights &amp; Vision paket. Miltal: 6 160 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: MDL85B. Billån från 2 861 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 1 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 1</g:custom_label_0>
+    <description>DSG 2.0 TDI/ Dragkrok/ ergoComfort/ Värmare/ PDC/ Lights &amp; Vision paket. Miltal: 6 160 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: MDL85B. Billån från 2 861 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 2 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 2</g:custom_label_0>
     <g:custom_label_2>2861</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 6 160 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/16acdbed-0ce4-47bd-afd1-7f3eb0fcc9f2</link>
@@ -1206,8 +1286,8 @@
     <vehicle_id>a25d603c-1916-4efc-9cba-45f5e8617eec</vehicle_id>
     <vehicle_registration_plate>LLH11J</vehicle_registration_plate>
     <title>Volkswagen ID.5 77 kWh 4Motion, 299hk</title>
-    <description>77 kWh 4Motion, 299hk. Utrustningsnivå: Comfort Plus. Miltal: 6 268 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: El. Registreringsnummer: LLH11J. Billån från 4 076 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 8 dagar sedan.</description>
-    <g:custom_label_0>Dagar i lager: 8</g:custom_label_0>
+    <description>77 kWh 4Motion, 299hk. Utrustningsnivå: Comfort Plus. Miltal: 6 268 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: El. Registreringsnummer: LLH11J. Billån från 4 076 kr/mån. Kontakta oss för mer information om detta fordon. Publicerad för 9 dagar sedan.</description>
+    <g:custom_label_0>Dagar i lager: 9</g:custom_label_0>
     <g:custom_label_2>4076</g:custom_label_2>
     <g:custom_label_3>Mätarställning: 6 268 mil</g:custom_label_3>
     <link>https://goingebil.se/sok/id/a25d603c-1916-4efc-9cba-45f5e8617eec</link>
